@@ -117,6 +117,8 @@ If you feel anything or have an idea about this mod,  please leave a comment. ( 
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
-[/list]  | anti-air defence, flak guns</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
+[/list]  | anti-air defence, flak guns 
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3838852023][img]https://img.shields.io/github/v/release/emipa606/MachineGunDefence?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | anti-air defence, flak guns</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.1</modVersion>
 </ModMetaData>
